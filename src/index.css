@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Manual overrides are only needed if you want a dark background 
+  before the app loads. Tailwind classes will handle the rest.
+*/
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background-color: #1a1a1a; 
+}
